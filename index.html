@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EventPro - Event Management Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>EventPro</h1>
+    <nav>
+        <a href="#gallery">Gallery</a>
+        <a href="#events">Events</a>
+        <a href="#booking">Booking</a>
+    </nav>
+</header>
+
+<!-- Hero Section (Home) -->
+<section class="hero" id="home">
+    <h2>We Plan Your Perfect Events</h2>
+    <p>Weddings • Concerts • Corporate Events</p>
+    <button onclick="showMessage()">View Events</button>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery">
+    <h2>Event Gallery</h2>
+
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+        <img src="https://images.unsplash.com/photo-1504805572947-34fad45aed93">
+        <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30">
+    </div>
+</section>
+
+<!-- Events Section -->
+<section id="events">
+    <h2>Upcoming Events</h2>
+
+    <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1518972559570-7cc1309f3229" alt="Music Concert">
+        <h3>Music Concert</h3>
+        <p>Live concert with top artists</p>
+        <p><strong>Date:</strong> 25 March 2026</p>
+    </div>
+
+    <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac" alt="Wedding Event">
+        <h3>Wedding Ceremony</h3>
+        <p>Luxury wedding planning</p>
+        <p><strong>Date:</strong> 10 April 2026</p>
+    </div>
+
+    <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87" alt="Corporate Event">
+        <h3>Corporate Conference</h3>
+        <p>Professional business events</p>
+        <p><strong>Date:</strong> 05 May 2026</p>
+    </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking">
+    <h2>Book Your Event</h2>
+
+    <form id="bookingForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="email" id="email" placeholder="Your Email">
+
+        <select id="eventType">
+            <option value="">Select Event Type</option>
+            <option>Music Concert</option>
+            <option>Wedding Ceremony</option>
+            <option>Corporate Conference</option>
+        </select><br>
+
+        <button type="submit">Submit Booking</button>
+    </form>
+
+    <p id="formMessage"></p>
+</section>
+
+<footer>
+    <p>© 2026 EventPro | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+

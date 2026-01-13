@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    background-image: url("https://yamchatime.com/wp-content/uploads/2024/05/The-Tropicana-Alam-Flash-Raya-Concert-attracted-more-than-5000-strong-crowd-696x457.jpg");
+    background-size: cover
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+    width: 100vw;
+    height:100vh;
+    object-fit: cover
+}
+
+.hero button {
+    background: orange;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.event-card {
+    background: white;
+    display: inline-block;
+    width: 300px;
+    margin: 15px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border-radius: 10px;
+}
+
+.event-card img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+form input, form select {
+    width: 80%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+form button {
+    background: #111;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+}
+
+.gallery img {
+    width: 220px;
+    height: 150px;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .event-card {
+        width: 90%;
+    }
+
+    .gallery img {
+        width: 90%;
+    }
+}
+
